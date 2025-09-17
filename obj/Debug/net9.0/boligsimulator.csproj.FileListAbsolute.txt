@@ -1,0 +1,14 @@
+C:\Users\martin.gravrak\dev\boligsimulator\bin\Debug\net9.0\boligsimulator.exe
+C:\Users\martin.gravrak\dev\boligsimulator\bin\Debug\net9.0\boligsimulator.deps.json
+C:\Users\martin.gravrak\dev\boligsimulator\bin\Debug\net9.0\boligsimulator.runtimeconfig.json
+C:\Users\martin.gravrak\dev\boligsimulator\bin\Debug\net9.0\boligsimulator.dll
+C:\Users\martin.gravrak\dev\boligsimulator\bin\Debug\net9.0\boligsimulator.pdb
+C:\Users\martin.gravrak\dev\boligsimulator\obj\Debug\net9.0\boligsimulator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\martin.gravrak\dev\boligsimulator\obj\Debug\net9.0\boligsimulator.AssemblyInfoInputs.cache
+C:\Users\martin.gravrak\dev\boligsimulator\obj\Debug\net9.0\boligsimulator.AssemblyInfo.cs
+C:\Users\martin.gravrak\dev\boligsimulator\obj\Debug\net9.0\boligsimulator.csproj.CoreCompileInputs.cache
+C:\Users\martin.gravrak\dev\boligsimulator\obj\Debug\net9.0\boligsimulator.dll
+C:\Users\martin.gravrak\dev\boligsimulator\obj\Debug\net9.0\refint\boligsimulator.dll
+C:\Users\martin.gravrak\dev\boligsimulator\obj\Debug\net9.0\boligsimulator.pdb
+C:\Users\martin.gravrak\dev\boligsimulator\obj\Debug\net9.0\boligsimulator.genruntimeconfig.cache
+C:\Users\martin.gravrak\dev\boligsimulator\obj\Debug\net9.0\ref\boligsimulator.dll

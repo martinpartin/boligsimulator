@@ -1,0 +1,36 @@
+{
+  "startYear": 2000,
+  "years": [
+  { "year": 2000, "annualInterest": 0.075, "annualInflation": 0.031, "annualUnemployment": 0.035 },
+  { "year": 2001, "annualInterest": 0.073, "annualInflation": 0.030, "annualUnemployment": 0.037 },
+  { "year": 2002, "annualInterest": 0.069, "annualInflation": 0.013, "annualUnemployment": 0.040 },
+  { "year": 2003, "annualInterest": 0.050, "annualInflation": 0.025, "annualUnemployment": 0.044 },
+  { "year": 2004, "annualInterest": 0.035, "annualInflation": 0.004, "annualUnemployment": 0.043 },
+  { "year": 2005, "annualInterest": 0.031, "annualInflation": 0.018, "annualUnemployment": 0.036 },
+  { "year": 2006, "annualInterest": 0.038, "annualInflation": 0.023, "annualUnemployment": 0.032 },
+  { "year": 2007, "annualInterest": 0.053, "annualInflation": 0.008, "annualUnemployment": 0.025 },
+  { "year": 2008, "annualInterest": 0.065, "annualInflation": 0.038, "annualUnemployment": 0.029 },
+  { "year": 2009, "annualInterest": 0.033, "annualInflation": 0.022, "annualUnemployment": 0.035 },
+  { "year": 2010, "annualInterest": 0.031, "annualInflation": 0.025, "annualUnemployment": 0.037 },
+  { "year": 2011, "annualInterest": 0.036, "annualInflation": 0.012, "annualUnemployment": 0.033 },
+  { "year": 2012, "annualInterest": 0.037, "annualInflation": 0.008, "annualUnemployment": 0.034 },
+  { "year": 2013, "annualInterest": 0.039, "annualInflation": 0.021, "annualUnemployment": 0.036 },
+  { "year": 2014, "annualInterest": 0.037, "annualInflation": 0.020, "annualUnemployment": 0.037 },
+  { "year": 2015, "annualInterest": 0.026, "annualInflation": 0.021, "annualUnemployment": 0.044 },
+  { "year": 2016, "annualInterest": 0.025, "annualInflation": 0.035, "annualUnemployment": 0.047 },
+  { "year": 2017, "annualInterest": 0.025, "annualInflation": 0.018, "annualUnemployment": 0.042 },
+  { "year": 2018, "annualInterest": 0.027, "annualInflation": 0.027, "annualUnemployment": 0.039 },
+  { "year": 2019, "annualInterest": 0.029, "annualInflation": 0.022, "annualUnemployment": 0.036 },
+  { "year": 2020, "annualInterest": 0.021, "annualInflation": 0.013, "annualUnemployment": 0.050 },
+  { "year": 2021, "annualInterest": 0.022, "annualInflation": 0.035, "annualUnemployment": 0.047 },
+  { "year": 2022, "annualInterest": 0.035, "annualInflation": 0.058, "annualUnemployment": 0.034 },
+  { "year": 2023, "annualInterest": 0.049, "annualInflation": 0.055, "annualUnemployment": 0.036 },
+  { "year": 2024, "annualInterest": 0.052, "annualInflation": 0.035, "annualUnemployment": 0.038 }
+  ],
+  "sources": [
+    "SSB (Statistisk sentralbyrå) – KPI årlig vekst (avrundet).",
+    "Norges Bank / Finansportaler – omtrentlig gjennomsnittlig flytende boliglånsrente (avrundet).",
+    "2024 verdier er foreløpige estimater og bør oppdateres når endelige tall foreligger."
+  ],
+  "notes": "Kalibrerte (avrundede) norske historiske tall 2000–2024. annualInterest tolkes som gjennomsnittlig nominell boliglånsrente. annualInflation er KPI vekst. Juster tall ved behov for mer nøyaktig analyse." 
+}
